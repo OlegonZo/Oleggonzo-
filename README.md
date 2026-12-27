@@ -8,7 +8,7 @@ I turn product ideas into testable AI-assisted applications, using Codex and oth
 
 **Moscow, Russia (UTC+3) · 100% remote · Full-time, part-time or project-based work**
 
-[Резюме на русском](RESUME_RU.md) · [English resume](RESUME.md) · [Telegram](https://t.me/Olejo29) · [Email](mailto:gulaevoleg191@gmail.com) · [LinkedIn](https://www.linkedin.com/in/oleg-gulyaev-939186238/)
+[Резюме на русском](RESUME_RU.md) · [English resume](RESUME.md) · [Telegram](https://t.me/Olejo29) · [Email](mailto:gulaevoleg191@gmail.com) · [LinkedIn](https://www.linkedin.com/in/oleg-gulyaev-web3/)
 
 ## Featured AI products
 
