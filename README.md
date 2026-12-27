@@ -2,7 +2,7 @@
 
 # Oleg Gulyaev
 
-**AI Product Builder · AI-assisted Development · Automation & Integrations**
+**AI Product Builder · Prototyping, acceptance testing and automation**
 
 I turn product ideas into testable AI-assisted applications, using Codex and other AI agents for implementation. I focus on defining requirements, acceptance criteria, user scenarios, product boundaries, and reproducible quality checks.
 
@@ -12,23 +12,23 @@ I turn product ideas into testable AI-assisted applications, using Codex and oth
 
 ## Featured AI products
 
-| Project | My role and current evidence |
+| Project | My role and results |
 |---|---|
-| **[PERVOSLOVO / ПЕРВОСЛОВО](https://github.com/OlegonZo/pervoslovo)** *(private, pre-alpha)* | Product owner for an Orthodox AI companion with evidence-linked claims, controlled user memory, Clerk-based private access, and DeepSeek/OpenAI LLM integration. A live audit covered **90 dialogues / 700 turns** and identified **16 systemic defect categories**; post-fix live acceptance is still pending. |
-| **[AI Fitness Coach PRO](https://github.com/OlegonZo/ai-fitness-coach)** *(research prototype)* | Product owner and fitness-domain expert guiding a computer-vision pipeline for squat video analysis, pose and motion observables, working-set identification, and tracking experiments. **Not yet a released fitness product.** Public main README reflects an earlier phase of development. |
+| **PERVOSLOVO / ПЕРВОСЛОВО** · Private project | As creator and product owner of this Russian-language Orthodox Christian AI companion, I defined how users verify claims against source passages, control memory and resume a conversation. In local testing with simulated responses, the 9 December 2026 build passed **331 Python tests and 47 Node.js tests**. I personally tested a separate build with live DeepSeek responses. |
+| **AI Fitness Coach PRO** · Private research prototype | As product owner, I draw on **16 years of coaching** to set filming requirements for barbell squats and review tracking errors when the rack or weight plates obscure the athlete. The prototype extracts 2D body landmarks from recorded video offline. |
 
-**Private code note:** PERVOSLOVO is not a public repository. A limited demo or technical review can be discussed by arrangement; the project name and capabilities are not a claim of a public product launch.
+A demo or technical review of PERVOSLOVO can be arranged on request.
 
 ## Other automation and engineering prototypes
 
-| Project | Scope and limitation |
+| Project | What it demonstrates |
 |---|---|
-| [AI Document Review Pipeline](https://github.com/OlegonZo/ai-document-review-pipeline) | FastAPI webhook → deterministic rules → SQLite decision records; n8n workflow example and unit tests. Synthetic demo, no production customer integration. |
-| [BotOps Control Center](https://github.com/OlegonZo/botops-control-center) | Deployed TypeScript/React operations dashboard, API status endpoints and recovery runbooks, optional OpenAI Responses integration. Demo telemetry. |
-| [Exchange Monitoring Lab](https://github.com/OlegonZo/exchange-monitoring-lab) | Paper-only data normalization and deterministic research-state logic with tests and CI. No live trading. |
-| [AI Creator Scout](https://github.com/OlegonZo/ld-latte-ai-test) | Profile-list normalization and human-review scoring prototype; no Instagram Direct integration. |
-| [Solana Memecoin Analyzer](https://github.com/OlegonZo/solana-memecoin-analyzer) | Explainable synthetic-data scoring with risk filters; no live orders. |
-| [Polymarket BTC Research](https://github.com/OlegonZo/polymarket-btc-bot) | Logged research and data-quality evaluation, including a negative hypothesis result; no claimed profitability. |
+| [AI Document Review Pipeline](https://github.com/OlegonZo/ai-document-review-pipeline) | Flags synthetic documents for human review when details are missing or invalid and logs each decision in SQLite. Includes a FastAPI webhook and an n8n example. All [12 unit tests](https://github.com/OlegonZo/ai-document-review-pipeline/tree/d6aceeabbe81763d19875961ca3883d211cf2f0f/tests) passed locally. |
+| [BotOps Control Center](https://github.com/OlegonZo/botops-control-center) | A React dashboard uses demo data from four systems to show process health, data freshness and recovery steps. |
+| [AI Creator Scout](https://github.com/OlegonZo/ld-latte-ai-test) | Ranks a supplied list of creators and drafts outreach messages for a manager to review. It sends no messages. |
+| [Exchange Monitoring Lab](https://github.com/OlegonZo/exchange-monitoring-lab) | Normalizes sample MEXC and Hyperliquid data and explains when a simulated short position would close. |
+| [Solana Memecoin Analyzer](https://github.com/OlegonZo/solana-memecoin-analyzer) | Uses synthetic data to show how wallet activity, liquidity and holder concentration affect token screening. |
+| [Polymarket BTC Research](https://github.com/OlegonZo/polymarket-btc-bot) | In a simulation covering 181 markets, the BTC momentum strategy fell short of breaking even. |
 
 ## How I work
 

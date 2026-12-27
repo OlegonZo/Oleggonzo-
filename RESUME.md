@@ -1,6 +1,6 @@
 # Oleg Gulyaev
 
-**AI Product Builder · AI-assisted Application Delivery · AI/API Automation**
+**AI Product Builder · Prototyping, acceptance testing and automation**
 
 Moscow, Russia (UTC+3) · 100% remote · Full-time, part-time, or project-based work
 
@@ -8,62 +8,47 @@ Moscow, Russia (UTC+3) · 100% remote · Full-time, part-time, or project-based 
 
 ## Professional summary
 
-I initiate and deliver AI-assisted software projects with Codex and other AI tools. My contributions include product definition, domain research, requirements and acceptance criteria, decomposition of complex problems, test scenarios, defect triage, and organizing independent AI-assisted reviews.
+I turn product ideas into working prototypes. I define user scenarios and acceptance criteria, then break the work into tasks for Codex and other AI agents. The agents write much of the code. I test user flows, review logs and prioritize fixes.
 
-My portfolio includes two active, unreleased products — AI Fitness Coach PRO and PERVOSLOVO — alongside smaller automation and API prototypes. I do not present AI-generated implementation as manually authored code or claim independent Python engineering proficiency. I validate work through observable product behavior, repeatable tests, structured reports, and evidence from runs.
-
-Interested in **AI Product Builder, AI Automation / Integration Specialist, AI-assisted rapid prototyping, AI product delivery coordination**, and project-based solutions work. I bring **16 years of fitness coaching experience** to FitnessTech/HealthTech projects.
+I’m looking for AI Product Builder, automation and integration roles, particularly in FitnessTech and HealthTech.
 
 ## Featured projects
 
-### PERVOSLOVO — source-grounded Orthodox AI companion
-**Stage: pre-alpha / preparing controlled private testing · Private repository**
+### PERVOSLOVO · Creator & Product Owner
 
-**Role:** product initiator and owner; requirements, scenarios, acceptance criteria, AI-assisted delivery, and quality review.
+Private project · Russian-language Orthodox Christian AI companion
 
-- Coordinating a conversational AI application with persistent conversation history, consent-controlled memory, account authentication, and private web access.
-- Responses use an evidence-binding design: individual assertions must trace to registered, reviewed source excerpts rather than unsupported generated claims.
-- Project stack: Python, DeepSeek/OpenAI LLM APIs, Railway, Clerk, GitHub, and regression/audit tooling.
-- Led a live quality audit covering **90 dialogues / 700 turns**; the team identified **16 categories of defects** in conversation quality and safety and developed systematic remediation.
-- **Limitations:** offline checks do not establish real-model naturalness; final post-fix live acceptance and wider rollout remain pending.
+- Defined how users can open the exact passage behind a claim, choose what the app remembers and retry a request if a response is lost.
+- Set acceptance criteria for returning from a source to the same point in the conversation and restoring a chat after a restart.
+- The 9 December 2026 build passed **331 Python tests and 47 Node.js tests** in local testing with simulated responses. Browser tests confirmed **14 user scenarios**.
+- I personally tested a separate build with live DeepSeek responses. A demo or technical review can be arranged on request.
 
-[Private repository](https://github.com/OlegonZo/pervoslovo) — code and technical artifacts available for review by arrangement.
+### AI Fitness Coach PRO · Product Owner & Fitness Coach
 
-### AI Fitness Coach PRO — video-based exercise analysis
-**Stage: research prototype / pilot validation**
+Private research prototype · Video analysis of barbell squats
 
-**Role:** product owner and fitness-domain expert; exercise-analysis requirements, test-video collection and review, evaluation of technical alternatives.
+- Drawing on **16 years of coaching**, I set recording criteria for side-view videos of barbell squats. The shoulders, hips, knees, ankles and feet must stay in frame.
+- I compare test clips with tracked joint positions to spot errors when the rack or weight plates obscure part of the body.
+- The prototype uses MediaPipe and PyAV to extract 2D body landmarks from recorded video offline.
 
-- Coordinating a pipeline for squat video analysis: pose extraction, frame processing, movement segmentation, working-set association, and observable movement proxies.
-- Investigating tracking errors caused by occlusions and scene changes, with comparisons of athlete/barbell tracking approaches.
-- Project stack: Python, MediaPipe Pose, PyAV, computer vision, structured diagnostics, and test video datasets.
-- Exploring personal performance baselines and explainable training feedback.
-- **Limitations:** not a production consumer app; broad reliability and coaching claims have not yet been established.
+### [AI Document Review Pipeline](https://github.com/OlegonZo/ai-document-review-pipeline) · Public demo
 
-[GitHub repository](https://github.com/OlegonZo/ai-fitness-coach) — the public main-branch README reflects an earlier phase; some experiments remain in local development.
+- Defined rules for routing documents to human review, including missing counterparty details and invalid amounts. A FastAPI webhook accepts synthetic documents. SQLite stores each decision and its reasons. The repository includes an n8n example.
+- All [12 unit tests](https://github.com/OlegonZo/ai-document-review-pipeline/tree/d6aceeabbe81763d19875961ca3883d211cf2f0f/tests) passed locally, covering routing rules, audit records, transaction rollback and data persistence.
 
-## Additional engineering and automation prototypes
+## Other prototypes and research
 
-### [AI Document Review Pipeline](https://github.com/OlegonZo/ai-document-review-pipeline)
-FastAPI webhook, deterministic business-rule routing, SQLite decision logging, an importable n8n workflow example, and unit tests. Synthetic/demo data only; no customer deployment claim.
+- [BotOps Control Center](https://github.com/OlegonZo/botops-control-center) — React dashboard showing process health, data freshness and recovery instructions for four systems using demo data.
+- [AI Creator Scout](https://github.com/OlegonZo/ld-latte-ai-test) — ranks creators from a supplied list and drafts messages for manual review without sending them.
+- [Exchange Monitoring Lab](https://github.com/OlegonZo/exchange-monitoring-lab) — normalizes sample MEXC and Hyperliquid data and explains simulated exits from short positions.
+- [Solana Memecoin Analyzer](https://github.com/OlegonZo/solana-memecoin-analyzer) — shows how wallet activity, liquidity and holder concentration affect token screening on synthetic data.
+- [Polymarket BTC Research](https://github.com/OlegonZo/polymarket-btc-bot) — a simulation across 181 markets found that the BTC momentum strategy fell short of breaking even.
 
-### [BotOps Control Center](https://github.com/OlegonZo/botops-control-center)
-Deployed TypeScript/React operations dashboard with health/brief endpoints, recovery runbooks, and optional server-side OpenAI Responses API. Displayed telemetry is demo-only.
+## Skills and tools
 
-### [Exchange Monitoring Lab](https://github.com/OlegonZo/exchange-monitoring-lab)
-Paper-only Python research package for MEXC/Hyperliquid data normalization, deterministic process states, tests, and CI. No live trading.
+**Product work** · Requirements, user scenarios, acceptance criteria, rapid prototyping with Codex, defect analysis, regression testing and independent AI-assisted reviews.
 
-Other research: [AI Creator Scout](https://github.com/OlegonZo/ld-latte-ai-test) · [Solana Memecoin Analyzer](https://github.com/OlegonZo/solana-memecoin-analyzer) · [Polymarket BTC Research](https://github.com/OlegonZo/polymarket-btc-bot).
-
-## My AI-assisted delivery process
-
-1. Define the product problem, scope, constraints, and acceptance conditions.
-2. Coordinate implementation through AI coding agents and evaluate candidate approaches.
-3. Validate results with executable scenarios, tests, logs, reproducible artifacts, and independent AI-assisted audits.
-4. Group defects by root cause and request systemic fixes with regression coverage.
-5. Distinguish prototype readiness, offline test success, fresh live-model quality, and production release.
-
-**Technologies used in AI-assisted projects:** Python, FastAPI, REST APIs, webhooks, SQLite, n8n, TypeScript, React, Git/GitHub, GitHub Actions, pytest/unittest, Playwright, LLM APIs, DeepSeek, OpenAI, MediaPipe, PyAV, Railway, and Clerk. This is a project-stack list, not a claim of independent coding expertise in every technology.
+**Technologies used in my projects** · Python, FastAPI, REST APIs, webhooks, SQLite, n8n, TypeScript, React, Git/GitHub, GitHub Actions, pytest, unittest, Playwright, DeepSeek and OpenAI APIs, MediaPipe, PyAV, Railway and Clerk.
 
 ## Domain experience
 
